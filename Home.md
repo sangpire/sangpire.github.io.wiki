@@ -23,6 +23,7 @@ You can also highlight snippets of text (we use the excellent [Pygments][] libra
 
 [Pygments]: http://www.pygments.org/
 
+한글 테스트.
 
 Here's an example of some Python code:
 
